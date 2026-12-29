@@ -52,7 +52,7 @@ export default function AuthPage() {
           router.refresh();
         }
       } else {
-        const { error } = await supabase.auth.signUp({
+        const { data, error } = await supabase.auth.signUp({
           email,
           password,
           options: {
@@ -62,10 +62,14 @@ export default function AuthPage() {
         });
         if (error) {
           setErrorMsg(error.message);
+        } else if (data.session) {
+          router.push("/");
+          router.refresh();
         } else {
           setSuccessMsg(
-            "Đăng ký thành công! Vui lòng kiểm tra email để xác nhận tài khoản (hoặc đăng nhập ngay nếu Supabase tắt xác nhận email)."
+            "Đăng ký thành công! Bạn có thể đăng nhập ngay bây giờ."
           );
+          setMode("login");
         }
       }
     } finally {
