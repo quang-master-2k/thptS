@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import { FileText, Printer, CheckSquare, Square } from "lucide-react";
 import { useApp } from "@/components/AppProvider";
 import { MathBlock, MathText } from "@/components/MathText";
-import { getProblemTypesByTopic } from "@/data";
+import { FINAL_10MIN_CHECKLIST, getProblemTypesByTopic } from "@/data";
 
 export default function CheatSheetPage() {
   const { topics, problemTypes, settings } = useApp();
@@ -150,6 +150,26 @@ export default function CheatSheetPage() {
             </section>
           );
         })}
+
+        {/* Printable 10-Min Final Exam Checklist */}
+        <section className="print-break-inside-avoid rounded-2xl border-2 border-rose-200 dark:border-rose-900/60 bg-rose-50/40 dark:bg-rose-950/20 p-5 space-y-3">
+          <h3 className="font-extrabold text-sm sm:text-base text-rose-900 dark:text-rose-300 uppercase">
+            CHECKLIST RÀ SOÁT 10 PHÚT CUỐI TRONG PHÒNG THI (CHỐNG MẤT ĐIỂM OAN 0,25Đ)
+          </h3>
+          <div className="grid sm:grid-cols-2 gap-3">
+            {FINAL_10MIN_CHECKLIST.map((item) => (
+              <div
+                key={item.code}
+                className="rounded-xl bg-white dark:bg-slate-900 border border-rose-200/70 dark:border-rose-900/50 p-3 text-xs leading-relaxed"
+              >
+                <div className="font-extrabold text-[#16325B] dark:text-amber-300 mb-1">
+                  {item.code}
+                </div>
+                <MathText text={item.check} />
+              </div>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );

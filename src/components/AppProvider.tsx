@@ -558,6 +558,18 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     );
     if (pErr) return { ok: false, error: pErr.message };
 
+    // Remove obsolete slugs from earlier versions so Postgres stays cleanly synced
+    const validSlugs = new Set(DEFAULT_PROBLEM_TYPES.map((p) => p.slug));
+    const { data: existingRows } = await supabase
+      .from("problem_types")
+      .select("slug");
+    const staleSlugs = (existingRows ?? [])
+      .map((r) => r.slug as string)
+      .filter((s) => !validSlugs.has(s));
+    if (staleSlugs.length > 0) {
+      await supabase.from("problem_types").delete().in("slug", staleSlugs);
+    }
+
     await refreshData();
     return { ok: true };
   }, [isAdmin, refreshData]);

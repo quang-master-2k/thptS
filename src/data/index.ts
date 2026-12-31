@@ -9,11 +9,61 @@ export const DEFAULT_APP_SETTINGS: AppSettings = {
   id: 1,
   site_name: "Toán 10 Hà Nội Pro",
   site_tagline:
-    "Hệ thống tổng hợp lý thuyết & phân dạng chi tiết 5 bài thi vào lớp 10 THPT Hà Nội (GDPT 2018)",
+    "Bản đồ tổng thể 5 Bài · 63+ tiểu dạng chi tiết chuẩn biểu điểm Sở GD&ĐT Hà Nội (GDPT 2018)",
   free_mode_enabled: true,
   vip_banner_text:
-    "Đang mở MIỄN PHÍ 100% toàn bộ 5 chuyên đề (38 tiểu dạng). Đăng nhập để lưu tiến độ 0 → 10 điểm và luyện Quiz đoán dạng!",
+    "Đang mở MIỄN PHÍ 100% trọn bộ 5 chuyên đề (63 dạng Master Blueprint + Mở rộng Parabol GDPT 2018). Đăng nhập để lưu tiến độ 0 → 10 điểm!",
 };
+
+export const EXAM_STRATEGY_PHASES = [
+  {
+    phase: "75 phút đầu · Mức nền tuyệt đối không sai",
+    target: "7,50 điểm",
+    colorClass: "border-emerald-300 bg-emerald-50/70 dark:border-emerald-800 dark:bg-emerald-950/30",
+    badgeClass: "bg-emerald-600 text-white",
+    items: [
+      "Bài I (1,50đ · 10 phút): Trọn 2 ý Thống kê & Xác suất",
+      "Bài II.1 & II.2 (1,00đ · 10 phút): Tính giá trị A & Rút gọn B",
+      "Bài III.1 & III.2 (2,00đ · 20 phút): Lập PT & Lập HPT thực tế",
+      "Bài IV.1, 2a, 2b (3,00đ · 35 phút): Hình không gian, Tứ giác nội tiếp & Đồng dạng",
+    ],
+  },
+  {
+    phase: "35 phút tiếp theo · Bứt phá Top 1–2 Hà Nội",
+    target: "9,00 – 9,50+ điểm",
+    colorClass: "border-amber-300 bg-amber-50/70 dark:border-amber-800 dark:bg-amber-950/30",
+    badgeClass: "bg-amber-500 text-slate-950",
+    items: [
+      "Bài II.3 (0,50đ · 5 phút): Bài toán phụ (Kẹp miền, BPT, GTLN/GTNN)",
+      "Bài III.3 (0,50đ · 5 phút): Định lý Viète & Tham số m",
+      "Bài IV.2c (1,00đ · 10 phút): Thẳng hàng, Đồng quy, Điểm cố định, Cực trị hình",
+      "Bài V (0,50đ · 15 phút): Tối ưu thực tế (Diện tích, Kinh tế) hoặc BĐT AM-GM",
+    ],
+  },
+];
+
+export const FINAL_10MIN_CHECKLIST = [
+  {
+    code: "Bài I (1,5đ)",
+    check:
+      "Đã viết tường minh phép tính $f_i = \\frac{n_i}{N}\\cdot 100\\%$ trước khi kẻ bảng, tổng $= 100\\%$, đủ ký hiệu %? Bài Xác suất đã có cụm 'đồng khả năng' và liệt kê phần tử trong $\\{\\dots\\}$?",
+  },
+  {
+    code: "Bài II (1,5đ)",
+    check:
+      "Ý 1 có câu '(thỏa mãn ĐKXĐ)'? Ý 2 đã thử lại bằng $x = 16$ hoặc $x = 9$? Ý 3 giải BPT có chuyển vế quy đồng (không nhân chéo) và chặn $x \\ge 0$?",
+  },
+  {
+    code: "Bài III (2,5đ)",
+    check:
+      "Bài lập PT/HPT đã ghi đủ đơn vị + điều kiện chặt ($x \\in \\mathbb{N}^*$, $x > v_{\\text{nước}}$, $x, y > T$), đối chiếu nghiệm trước khi kết luận? Bài Viète đã giải & đối chiếu $\\Delta > 0$?",
+  },
+  {
+    code: "Bài IV & V (4,5đ)",
+    check:
+      "Ý 1 Hình học đã chia đôi đường kính $d$ lấy bán kính $R$ và làm tròn đúng hàng yêu cầu? Ý 2 đã chứng minh tam giác đồng dạng trước khi suy ra hệ thức lượng (chuẩn GDPT 2018)? Bài V đã chỉ rõ dấu '='?",
+  },
+];
 
 export const DEFAULT_TOPICS: Topic[] = [
   topicBai1,

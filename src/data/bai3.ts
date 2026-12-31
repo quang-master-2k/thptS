@@ -4,10 +4,11 @@ export const topicBai3: Topic = {
   slug: "bai-3",
   code: "Bài III",
   title: "Giải toán thực tế (PT / HPT) & PT bậc hai – Viète",
-  subtitle: "Trọn bộ lý thuyết & 15 tiểu dạng chi tiết (8 dạng Toán thực tế + 7 dạng Định lý Viète)",
+  subtitle: "15 dạng cốt lõi từ Master Blueprint (8 Toán thực tế + 7 Viète) & Mở rộng GDPT 2018 (Parabol)",
   score_weight: 2.5,
+  time_allocation: "25 phút",
   exam_structure:
-    "Bài III chiếm số điểm lớn thứ hai toàn đề (2,50 điểm, chỉ sau bài Hình học) và gồm 3 ý cố định: Ý 1 (1,00 điểm) – Giải bài toán thực tế bằng cách lập phương trình; Ý 2 (1,00 điểm) – Giải bài toán thực tế bằng cách lập hệ phương trình; Ý 3 (0,50 điểm) – Phương trình bậc hai một ẩn & Ứng dụng Định lý Viète.",
+    "Bài III chiếm số điểm lớn thứ hai toàn đề (2,50 điểm – thời gian chuẩn 25 phút) và gồm 3 ý cố định: Ý 1 (1,00 điểm) – Giải bài toán thực tế bằng cách lập phương trình (Dạng III.1–III.4); Ý 2 (1,00 điểm) – Lập hệ phương trình (Dạng III.5–III.8); Ý 3 (0,50 điểm) – Phương trình bậc hai, Định lý Viète (Dạng III.9–III.15) & Mở rộng Parabol GDPT 2018 (III.16).",
   sort_order: 3,
   is_published: true,
   theory_sections: [
@@ -84,7 +85,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-1",
-    code: "Dạng 1 (Ý 1.1)",
+    code: "Dạng III.1 (Ý 1.1)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập phương trình: Toán Chuyển động đường bộ & Chuyển động dòng nước",
     sub_score: "1,00 điểm",
@@ -147,7 +148,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-2",
-    code: "Dạng 2 (Ý 1.2)",
+    code: "Dạng III.2 (Ý 1.2)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập phương trình: Toán Năng suất lao động & Điều động xe / máy móc",
     sub_score: "1,00 điểm",
@@ -207,7 +208,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-3",
-    code: "Dạng 3 (Ý 1.3)",
+    code: "Dạng III.3 (Ý 1.3)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập phương trình: Bài toán Lãi suất kép 2 năm / Tăng trưởng dân số (GDPT 2018)",
     sub_score: "1,00 điểm",
@@ -267,7 +268,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-4",
-    code: "Dạng 4 (Ý 1.4)",
+    code: "Dạng III.4 (Ý 1.4)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập phương trình: Bài toán Hình học thực tế (Diện tích mảnh đất, Lối đi xung quanh)",
     sub_score: "1,00 điểm",
@@ -328,7 +329,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-5",
-    code: "Dạng 5 (Ý 2.1)",
+    code: "Dạng III.5 (Ý 2.1)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập hệ phương trình: Toán Làm chung – Làm riêng & Hai vòi nước chảy vào bể",
     sub_score: "1,00 điểm",
@@ -389,7 +390,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-6",
-    code: "Dạng 6 (Ý 2.2)",
+    code: "Dạng III.6 (Ý 2.2)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập hệ phương trình: Phần trăm vượt mức sản xuất / Giảm giá / Tỉ lệ đạt chuẩn",
     sub_score: "1,00 điểm",
@@ -450,7 +451,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-7",
-    code: "Dạng 7 (Ý 2.3)",
+    code: "Dạng III.7 (Ý 2.3)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập hệ phương trình: Bài toán Hình học (Tăng/giảm kích thước hình chữ nhật)",
     sub_score: "1,00 điểm",
@@ -510,7 +511,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-8",
-    code: "Dạng 8 (Ý 2.4)",
+    code: "Dạng III.8 (Ý 2.4)",
     group_name: "Nhóm A: 8 Dạng Toán thực tế lập PT / HPT (2,00 điểm)",
     title: "Lập hệ phương trình: Cấu tạo số tự nhiên & Chuyển động gặp nhau",
     sub_score: "1,00 điểm",
@@ -572,7 +573,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-9",
-    code: "Dạng 9 (Ý 3.1)",
+    code: "Dạng III.9 (Ý 3.1)",
     group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
     title: "Viète – Kiểu 1: Hệ thức đối xứng bậc hai, bậc ba & phân thức",
     sub_score: "0,50 điểm",
@@ -627,7 +628,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-10",
-    code: "Dạng 10 (Ý 3.2)",
+    code: "Dạng III.10 (Ý 3.2)",
     group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
     title: "Viète – Kiểu 2: Hệ thức chứa giá trị tuyệt đối |x₁ - x₂| = k hoặc |x₁| + |x₂| = k",
     sub_score: "0,50 điểm",
@@ -683,7 +684,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-11",
-    code: "Dạng 11 (Ý 3.3)",
+    code: "Dạng III.11 (Ý 3.3)",
     group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
     title: "Viète – Kiểu 3: Hệ thức KHÔNG ĐỐI XỨNG (x₁ + 2x₂ = 5 hoặc x₁ = 2x₂)",
     sub_score: "0,50 điểm",
@@ -738,7 +739,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-12",
-    code: "Dạng 12 (Ý 3.4)",
+    code: "Dạng III.12 (Ý 3.4)",
     group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
     title: "Viète – Kiểu 4: Hạ bậc đa thức bậc cao (x₁² + 2mx₂ = 7 hoặc x₁² - 3x₁ + x₂ = 5)",
     sub_score: "0,50 điểm",
@@ -793,7 +794,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-13",
-    code: "Dạng 13 (Ý 3.5)",
+    code: "Dạng III.13 (Ý 3.5)",
     group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
     title: "Viète – Kiểu 5: Điều kiện về dấu của hai nghiệm (Trái dấu, Cùng dương, Cùng âm)",
     sub_score: "0,50 điểm",
@@ -848,7 +849,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-14",
-    code: "Dạng 14 (Ý 3.6)",
+    code: "Dạng III.14 (Ý 3.6)",
     group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
     title: "Viète – Kiểu 6: Tìm hệ thức liên hệ giữa x₁, x₂ độc lập với tham số m",
     sub_score: "0,50 điểm",
@@ -903,7 +904,7 @@ export const problemTypesBai3: ProblemType[] = [
   {
     topic_slug: "bai-3",
     slug: "bai-3-dang-15",
-    code: "Dạng 15 (Ý 3.7)",
+    code: "Dạng III.15 (Ý 3.7)",
     group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
     title: "Viète – Kiểu 7: Tìm GTLN / GTNN của biểu thức đối xứng A(x₁, x₂) theo tham số m",
     sub_score: "0,50 điểm",
@@ -954,5 +955,60 @@ export const problemTypesBai3: ProblemType[] = [
     quiz_formula_hint: "$A = S^2 - 3P \\to a(m - m_0)^2 + k$ và kiểm tra $m_0$ thuộc miền $\\Delta \\ge 0$",
     is_vip: true,
     sort_order: 15,
+  },
+  {
+    topic_slug: "bai-3",
+    slug: "bai-3-dang-16",
+    code: "Dạng III.16 (Mở rộng GDPT 2018)",
+    group_name: "Nhóm B: 7 Dạng PT bậc hai & Định lý Viète (0,50 điểm)",
+    title: "Cập nhật GDPT 2018: Tương giao Parabol y = ax² – Đường thẳng & Bài toán cổng vòm",
+    sub_score: "0,50 điểm",
+    difficulty: "trung-binh",
+    exam_years: ["2025", "2026"],
+    keywords: ["Parabol", "y = ax²", "tương giao", "đường thẳng", "cổng vòm", "GDPT 2018", "III.16"],
+    recognition_signs:
+      "Cho Parabol $(P): y = ax^2$ ($a \\ne 0$) và đường thẳng $(d): y = bx + c$, tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt thỏa mãn hệ thức tọa độ $(x_1, y_1), (x_2, y_2)$; HOẶC bài toán thực tế đo chiều cao cổng vòm / quỹ đạo Parabol.",
+    method_steps: [
+      "Lập phương trình hoành độ giao điểm của $(P)$ và $(d)$: $ax^2 - bx - c = 0$.",
+      "Điều kiện $(d)$ cắt $(P)$ tại 2 điểm phân biệt $\\Leftrightarrow \\Delta > 0$. Áp dụng Viète cho hoành độ $x_1, x_2$ (nếu hệ thức chứa tung độ $y_1, y_2$ thì thay $y_1 = ax_1^2$ hoặc $y_1 = bx_1 + c$!).",
+      "Với bài toán cổng vòm thực tế: gắn hệ trục tọa độ $Oxy$ sao cho đỉnh vòm là gốc $O(0; 0)$ (hoặc trục đối xứng là $Oy$), thay tọa độ chân vòm tìm hệ số $a$ của $y = ax^2$ rồi tính chiều cao tại vị trí cần hỏi.",
+    ],
+    traps: [
+      "Thay nhầm tung độ $y_1 = ax_1^2$ làm bậc tăng cao thay vì thay $y_1 = bx_1 + c$ từ đường thẳng (d) cho nhẹ!",
+      "Trong bài toán cổng vòm Parabol, quên lấy nửa chiều rộng chân vòm khi tính hoành độ $x = \\frac{L}{2}$.",
+    ],
+    example: {
+      prompt:
+        "Cho Parabol $(P): y = x^2$ và đường thẳng $(d): y = 2mx - m + 2$. Tìm $m$ để $(d)$ cắt $(P)$ tại hai điểm phân biệt có hoành độ $x_1, x_2$ thỏa mãn $y_1 + y_2 = 10$.",
+      steps: [
+        {
+          label: "Bước 1: Lập PT hoành độ giao điểm & Kiểm tra Δ' > 0",
+          points: "+0,25đ",
+          content:
+            "PT hoành độ giao điểm: $x^2 - 2mx + m - 2 = 0$. Có $\\Delta' = m^2 - m + 2 = \\left(m - \\frac{1}{2}\\right)^2 + \\frac{7}{4} > 0$ với mọi $m$, nên $(d)$ luôn cắt $(P)$ tại 2 điểm phân biệt.",
+        },
+        {
+          label: "Bước 2: Đưa y₁ + y₂ về x₁, x₂ theo (d) & Dùng Viète",
+          points: "+0,25đ",
+          content:
+            "Thay $y_1 = 2mx_1 - m + 2$ và $y_2 = 2mx_2 - m + 2$: $y_1 + y_2 = 2m(x_1 + x_2) - 2m + 4 = 10$. Theo Viète $x_1 + x_2 = 2m \\Rightarrow 4m^2 - 2m - 6 = 0 \\Leftrightarrow m = \\frac{3}{2}$ hoặc $m = -1$.",
+        },
+      ],
+      conclusion: "Vậy $m \\in \\left\\{-1; \\frac{3}{2}\\right\\}$.",
+    },
+    practice_exercises: [
+      {
+        id: "b3-d16-ex1",
+        prompt:
+          "Một cổng chào hình Parabol $y = -\\frac{1}{2}x^2$ có chiều rộng chân cổng là $8\\text{ m}$. Tính chiều cao của cổng chào.",
+        hint: "Chân cổng rộng $8\\text{ m} \\Rightarrow x = \\pm 4$. Thay $x = 4$ vào $y = -\\frac{1}{2}x^2$ lấy giá trị tuyệt đối.",
+        answer: "Chiều cao cổng chào là $|y| = \\frac{1}{2} \\cdot 4^2 = 8\\text{ m}$.",
+      },
+    ],
+    quiz_prompt:
+      "Cho $(P): y = x^2$ và $(d): y = 2mx - m + 2$. Để tính $y_1 + y_2$ nhanh nhất theo Viète, nên thay $y_1, y_2$ theo $(P)$ hay $(d)$?",
+    quiz_formula_hint: "Thay theo $(d)$ bậc nhất: $y_1 + y_2 = 2m(x_1+x_2) - 2m + 4$ nhanh hơn nhiều so với $x_1^2 + x_2^2$!",
+    is_vip: true,
+    sort_order: 16,
   },
 ];

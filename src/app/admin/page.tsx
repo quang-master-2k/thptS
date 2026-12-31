@@ -457,13 +457,13 @@ export default function AdminPage() {
                 supabase/migrations/001_initial_schema.sql
               </code>{" "}
               trong SQL Editor, điền khóa vào <code>.env.local</code>, nâng tài khoản của bạn lên{" "}
-              <code>role = &apos;admin&apos;</code> rồi bấm nút bên dưới để đẩy toàn bộ 5 Bài (38 tiểu dạng) lên Postgres trong 1 giây!
+              <code>role = &apos;admin&apos;</code> rồi bấm nút bên dưới để đẩy toàn bộ 5 Bài (64 tiểu dạng) lên Postgres trong 1 giây!
             </p>
             <button
               disabled={!supabaseReady}
               onClick={async () => {
                 const res = await seedDefaultsToSupabase();
-                if (res.ok) showToast("Đã đồng bộ trọn bộ 5 Bài (38 dạng) lên Supabase!");
+                if (res.ok) showToast("Đã đồng bộ trọn bộ 5 Bài (64 dạng) lên Supabase!");
                 else showToast(res.error || "Không thể đồng bộ.");
               }}
               className="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 disabled:opacity-50 text-white text-sm font-bold transition"

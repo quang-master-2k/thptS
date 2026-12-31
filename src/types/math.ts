@@ -69,6 +69,7 @@ export interface Topic {
   title: string;
   subtitle: string;
   score_weight: number;
+  time_allocation?: string;
   exam_structure: string;
   theory_sections: TheorySection[];
   cheat_sheet_items: CheatSheetItem[];

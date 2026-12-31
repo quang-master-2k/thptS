@@ -13,7 +13,7 @@ const beVietnamPro = Be_Vietnam_Pro({
 export const metadata: Metadata = {
   title: "Toán 10 Hà Nội Pro — Trọn bộ 5 Bài thi vào lớp 10 THPT (GDPT 2018)",
   description:
-    "Hệ thống tổng hợp lý thuyết, 38 tiểu dạng chi tiết theo đúng biểu điểm Sở GD&ĐT Hà Nội, lời giải mở từng bước, bẫy mất điểm, Quiz đoán dạng và Tờ công thức bỏ túi in PDF.",
+    "Hệ thống tổng hợp lý thuyết, 63+ tiểu dạng chi tiết theo đúng biểu điểm Sở GD&ĐT Hà Nội (GDPT 2018), lời giải mở từng bước, bẫy mất điểm, Quiz đoán dạng và Tờ công thức bỏ túi in PDF.",
 };
 
 export default function RootLayout({

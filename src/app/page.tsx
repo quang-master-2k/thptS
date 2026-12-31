@@ -14,7 +14,11 @@ import {
   TrendingUp,
 } from "lucide-react";
 import { useApp } from "@/components/AppProvider";
-import { computeEstimatedScore } from "@/data";
+import {
+  computeEstimatedScore,
+  EXAM_STRATEGY_PHASES,
+  FINAL_10MIN_CHECKLIST,
+} from "@/data";
 import { MathText } from "@/components/MathText";
 
 const QUICK_SEARCH_TAGS = [
@@ -289,7 +293,7 @@ export default function HomePage() {
                 <div className={`bg-gradient-to-r ${gradient} px-5 py-4 text-white`}>
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-extrabold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-white/20">
-                      {topic.code}
+                      {topic.code} {topic.time_allocation ? `· ${topic.time_allocation}` : ""}
                     </span>
                     <span className="text-sm font-extrabold text-amber-300">
                       {topic.score_weight.toFixed(2).replace(".", ",")} điểm
@@ -373,6 +377,63 @@ export default function HomePage() {
                 Mở Tờ công thức bỏ túi (PDF)
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 120-Minute Exam Strategy & 10-Min Final Checklist */}
+      <section className="grid lg:grid-cols-12 gap-6">
+        <div className="lg:col-span-7 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-6 shadow-sm space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-lg font-extrabold text-slate-900 dark:text-white">
+              Chiến lược phân bổ 120 phút chinh phục 8,5 – 9,5+ điểm
+            </h2>
+            <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#16325B]/10 text-[#16325B] dark:bg-amber-400/15 dark:text-amber-300">
+              Mục tiêu Top 1–2 Hà Nội
+            </span>
+          </div>
+          <div className="grid sm:grid-cols-2 gap-4">
+            {EXAM_STRATEGY_PHASES.map((phase) => (
+              <div
+                key={phase.phase}
+                className={`rounded-xl border p-4 space-y-2.5 ${phase.colorClass}`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs font-extrabold uppercase tracking-wide text-slate-800 dark:text-slate-100">
+                    {phase.phase}
+                  </span>
+                  <span
+                    className={`text-xs font-extrabold px-2 py-0.5 rounded-md shrink-0 ${phase.badgeClass}`}
+                  >
+                    {phase.target}
+                  </span>
+                </div>
+                <ul className="list-disc pl-4 space-y-1.5 text-xs sm:text-[13px] text-slate-700 dark:text-slate-200 leading-relaxed">
+                  {phase.items.map((it, idx) => (
+                    <li key={idx}>{it}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div className="lg:col-span-5 rounded-2xl border border-rose-200 dark:border-rose-900/60 bg-rose-50/40 dark:bg-rose-950/20 p-5 sm:p-6 shadow-sm space-y-3.5">
+          <h2 className="text-lg font-extrabold text-rose-900 dark:text-rose-300">
+            Checklist 10 phút cuối phòng thi (Chống mất 0,25đ)
+          </h2>
+          <div className="space-y-2.5">
+            {FINAL_10MIN_CHECKLIST.map((item) => (
+              <div
+                key={item.code}
+                className="rounded-xl bg-white dark:bg-slate-900 border border-rose-200/70 dark:border-rose-900/50 p-3 text-xs sm:text-[13px] leading-relaxed"
+              >
+                <span className="font-extrabold text-[#16325B] dark:text-amber-300 mr-1.5">
+                  {item.code}:
+                </span>
+                <MathText text={item.check} />
+              </div>
+            ))}
           </div>
         </div>
       </section>
